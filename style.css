@@ -1,0 +1,41 @@
+*{
+     margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+h1{
+    text-align: center;
+   
+}
+.pape{
+    display: flex;
+     flex-wrap: wrap; 
+    gap: 4px;
+    margin-top: 20px;
+     width: 620px;
+}
+.box{
+    width: 300px;
+    border:1px solid;
+    text-align:center;
+    border-color: blue;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.wear{
+     width: 300px;
+    border:1px solid;
+    text-align:center;
+    border-color: blue;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.man{
+    width: 300px;
+    border:1px solid;
+    text-align:center;
+    border-color: blue;
+    margin-top: 20px;
+    margen-left:20px;
+}
